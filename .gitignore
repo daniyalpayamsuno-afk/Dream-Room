@@ -1,0 +1,24 @@
+# Build output
+build/
+build-*/
+cmake-build-*/
+*.sln
+*.vcxproj
+*.xcworkspace
+*.xcodeproj
+_JuiceLibraryCode/
+JuceLibraryCode/
+
+# Packaged plug-ins
+*.vst3/
+*.component/
+DREAM-ROOM-*.zip
+DREAM-ROOM-*.tar.gz
+
+# Local validation logs
+auval-report.txt
+auval-list.txt
+
+# OS cruft
+.DS_Store
+Thumbs.db

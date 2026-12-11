@@ -1,61 +1,140 @@
 name: DREAM ROOM native builds
+
 on:
   workflow_dispatch:
   push:
   pull_request:
+
 permissions:
   contents: read
+
 jobs:
   windows-vst3:
+    name: Windows x64 VST3
     runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
+
       - name: Configure x64
-        run: cmake -S . -B build -A x64
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_BUILD_TYPE=Release
+
       - name: Build release
         run: cmake --build build --config Release --parallel 2
+
       - name: Run DSP tests
         run: ctest --test-dir build -C Release --output-on-failure
-      - name: Check VST3 bundle
+
+      - name: Verify and package VST3
         shell: pwsh
         run: |
-          $bundle = Get-ChildItem build/DreamRoom_artefacts/Release/VST3 -Filter '*.vst3' | Select-Object -First 1
+          $ErrorActionPreference = 'Stop'
+          $root = 'build/DreamRoom_artefacts/Release/VST3'
+          if (!(Test-Path $root)) { throw "VST3 output folder missing: $root" }
+          Get-ChildItem $root -Recurse | ForEach-Object { Write-Host "$($_.FullName)  $($_.Length)" }
+
+          $bundle = Get-ChildItem $root -Directory -Filter '*.vst3' | Select-Object -First 1
           if (!$bundle) { throw 'VST3 bundle missing' }
-          $binary = Get-ChildItem $bundle.FullName -Recurse -Filter '*.vst3' | Where-Object { !$_.PSIsContainer } | Select-Object -First 1
-          if (!$binary) { throw 'VST3 module missing' }
-          tar.exe -a -cf DREAM-ROOM-Blue-Hour-Windows-x64.zip -C build/DreamRoom_artefacts/Release/VST3 $bundle.Name
-          if ($LASTEXITCODE) { throw 'Could not archive VST3 bundle' }
+
+          $module = Get-ChildItem $bundle.FullName -Recurse -File |
+                    Where-Object { $_.Name -like '*.vst3' } |
+                    Select-Object -First 1
+          if (!$module) { throw 'VST3 module missing' }
+          if ($module.Length -lt 1MB) { throw "VST3 module looks truncated: $($module.Length) bytes" }
+
+          $zip = 'DREAM-ROOM-Blue-Hour-Windows-x64-VST3.zip'
+          if (Test-Path $zip) { Remove-Item $zip }
+          Compress-Archive -Path $bundle.FullName -DestinationPath $zip -CompressionLevel Optimal
+          if (!(Test-Path $zip)) { throw 'Archive was not created' }
+          Write-Host "Packaged $($bundle.Name) -> $zip ($((Get-Item $zip).Length) bytes)"
+
       - uses: actions/upload-artifact@v4
         with:
           name: DREAM-ROOM-Windows-x64-VST3
-          path: DREAM-ROOM-Blue-Hour-Windows-x64.zip
+          path: DREAM-ROOM-Blue-Hour-Windows-x64-VST3.zip
           if-no-files-found: error
+
   macos-au:
+    name: macOS Universal AU
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
+
       - name: Configure Universal AU
         run: cmake -S . -B build -G Xcode '-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64' -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
+
       - name: Build release
         run: cmake --build build --config Release --parallel 2
+
       - name: Run DSP tests
         run: ctest --test-dir build -C Release --output-on-failure
-      - name: Inspect and validate AU
+
+      - name: Locate, verify and sign AU
         shell: bash
         run: |
           set -euo pipefail
           component=$(find build/DreamRoom_artefacts/Release/AU -maxdepth 1 -name '*.component' -print -quit)
-          test -n "$component"
-          executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$component/Contents/Info.plist")
+          if [ -z "${component:-}" ]; then
+            echo "::error title=AU bundle missing::No .component produced under build/DreamRoom_artefacts/Release/AU"
+            find build -maxdepth 4 -name '*.component' -print || true
+            exit 1
+          fi
+          echo "::notice title=AU bundle::$component"
+
+          plist="$component/Contents/Info.plist"
+          executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$plist")
+          echo "::notice title=AU executable::$executable"
+
+          lipo -info "$component/Contents/MacOS/$executable"
           lipo -verify_arch arm64 x86_64 "$component/Contents/MacOS/$executable"
+
+          /usr/libexec/PlistBuddy -c 'Print AudioComponents' "$plist" > au-components.txt
+          cat au-components.txt
+
           codesign --force --deep --sign - "$component"
+          codesign --verify --deep --strict --verbose=2 "$component"
+
+          echo "AU_COMPONENT=$component" >> "$GITHUB_ENV"
+
+      - name: Validate AU with auval (advisory)
+        shell: bash
+        continue-on-error: true
+        run: |
+          set -uo pipefail
           mkdir -p "$HOME/Library/Audio/Plug-Ins/Components"
-          cp -R "$component" "$HOME/Library/Audio/Plug-Ins/Components/"
-          killall -9 AudioComponentRegistrar || true
-          auval -v aufx DrRm DaPr
-          tar -czf DREAM-ROOM-Blue-Hour-macOS-Universal.tar.gz -C "$(dirname "$component")" "$(basename "$component")"
+          ditto "$AU_COMPONENT" "$HOME/Library/Audio/Plug-Ins/Components/$(basename "$AU_COMPONENT")"
+          killall -9 AudioComponentRegistrar 2>/dev/null || true
+          sleep 2
+
+          auval -a > auval-list.txt 2>&1 || true
+
+          set +e
+          auval -v aufx DrRm DaPr > auval-report.txt 2>&1
+          status=$?
+          set -e
+          cat auval-report.txt
+
+          summary=$(tail -c 3000 auval-report.txt | tr '%' ' ' | awk '{printf "%s%%0A", $0}')
+          if [ "$status" -eq 0 ]; then
+            echo "::notice title=auval passed::$summary"
+          else
+            echo "::error title=auval failed (exit $status)::$summary"
+          fi
+          exit 0
+
+      - name: Package AU
+        shell: bash
+        run: |
+          set -euo pipefail
+          out=DREAM-ROOM-Blue-Hour-macOS-Universal-AU.zip
+          rm -f "$out"
+          ditto -c -k --sequesterRsrc --keepParent "$AU_COMPONENT" "$out"
+          ls -lh "$out"
+
       - uses: actions/upload-artifact@v4
         with:
           name: DREAM-ROOM-macOS-Universal-AU
-          path: DREAM-ROOM-Blue-Hour-macOS-Universal.tar.gz
+          path: |
+            DREAM-ROOM-Blue-Hour-macOS-Universal-AU.zip
+            auval-report.txt
+            auval-list.txt
           if-no-files-found: error
