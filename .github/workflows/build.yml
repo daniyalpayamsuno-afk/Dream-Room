@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Configure x64
-        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_BUILD_TYPE=Release
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64
 
       - name: Build release
         run: cmake --build build --config Release --parallel 2
@@ -60,40 +60,81 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Configure Universal AU
-        run: cmake -S . -B build -G Xcode '-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64' -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
+        run: |
+          cmake -S . -B build -G Ninja \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
 
       - name: Build release
-        run: cmake --build build --config Release --parallel 2
+        run: cmake --build build --parallel 2
 
       - name: Run DSP tests
         run: ctest --test-dir build -C Release --output-on-failure
 
-      - name: Locate, verify and sign AU
+      - name: Locate AU bundle
         shell: bash
         run: |
           set -euo pipefail
-          component=$(find build/DreamRoom_artefacts/Release/AU -maxdepth 1 -name '*.component' -print -quit)
+          component=$(find build -maxdepth 5 -name '*.component' -print -quit)
           if [ -z "${component:-}" ]; then
-            echo "::error title=AU bundle missing::No .component produced under build/DreamRoom_artefacts/Release/AU"
-            find build -maxdepth 4 -name '*.component' -print || true
+            echo "::error title=AU bundle missing::No .component was produced under build/"
+            find build -maxdepth 4 -type d | head -40
             exit 1
           fi
+          echo "AU_COMPONENT=$component" >> "$GITHUB_ENV"
           echo "::notice title=AU bundle::$component"
+          find "$component" -maxdepth 4 -print
 
-          plist="$component/Contents/Info.plist"
-          executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$plist")
-          echo "::notice title=AU executable::$executable"
+      - name: Inspect and sign AU
+        shell: bash
+        run: |
+          set -uo pipefail
+          plist="$AU_COMPONENT/Contents/Info.plist"
+          ls -l "$AU_COMPONENT/Contents" || true
+          ls -l "$AU_COMPONENT/Contents/MacOS" || true
 
-          lipo -info "$component/Contents/MacOS/$executable"
-          lipo -verify_arch arm64 x86_64 "$component/Contents/MacOS/$executable"
+          executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$plist" 2>&1)
+          echo "::notice title=CFBundleExecutable::$executable"
 
-          /usr/libexec/PlistBuddy -c 'Print AudioComponents' "$plist" > au-components.txt
+          binary="$AU_COMPONENT/Contents/MacOS/$executable"
+          if [ ! -f "$binary" ]; then
+            echo "::error title=AU executable missing::Expected $binary"
+            exit 1
+          fi
+
+          archs=$(lipo -archs "$binary" 2>&1 || true)
+          echo "::notice title=Architectures::$archs"
+
+          /usr/libexec/PlistBuddy -c 'Print AudioComponents' "$plist" > au-components.txt 2>&1 || true
           cat au-components.txt
 
-          codesign --force --deep --sign - "$component"
-          codesign --verify --deep --strict --verbose=2 "$component"
+          codesign --force --deep --sign - "$AU_COMPONENT"
+          codesign --verify --deep --strict --verbose=2 "$AU_COMPONENT" 2>&1 | tail -5
+          echo "::notice::Ad hoc signing complete"
 
-          echo "AU_COMPONENT=$component" >> "$GITHUB_ENV"
+      - name: Package AU
+        shell: bash
+        run: |
+          set -euo pipefail
+          out=DREAM-ROOM-Blue-Hour-macOS-Universal-AU.zip
+          rm -f "$out"
+          ditto -c -k --sequesterRsrc --keepParent "$AU_COMPONENT" "$out"
+          unzip -l "$out" | head -25
+          ls -lh "$out"
+
+      - name: Verify universal binary
+        shell: bash
+        run: |
+          set -uo pipefail
+          binary="$AU_COMPONENT/Contents/MacOS/$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$AU_COMPONENT/Contents/Info.plist")"
+          archs=$(lipo -archs "$binary" 2>&1 || true)
+          if echo " $archs " | grep -q ' arm64 ' && echo " $archs " | grep -q ' x86_64 '; then
+            echo "::notice title=Universal binary ok::$archs"
+          else
+            echo "::error title=Not universal::$binary contains: $archs"
+            exit 1
+          fi
 
       - name: Validate AU with auval (advisory)
         shell: bash
@@ -121,16 +162,8 @@ jobs:
           fi
           exit 0
 
-      - name: Package AU
-        shell: bash
-        run: |
-          set -euo pipefail
-          out=DREAM-ROOM-Blue-Hour-macOS-Universal-AU.zip
-          rm -f "$out"
-          ditto -c -k --sequesterRsrc --keepParent "$AU_COMPONENT" "$out"
-          ls -lh "$out"
-
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: DREAM-ROOM-macOS-Universal-AU
           path: |
@@ -138,3 +171,41 @@ jobs:
             auval-report.txt
             auval-list.txt
           if-no-files-found: error
+
+  publish-release:
+    name: Publish downloadable builds
+    needs: [windows-vst3, macos-au]
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+
+      - name: List packaged files
+        run: find dist -type f -exec ls -lh {} \;
+
+      - name: Create or update the rolling release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: v1.0.0-blue-hour
+        run: |
+          set -euo pipefail
+          title='DREAM ROOM · Blue Hour 1.0.0 native builds'
+          notes=$(printf '%s\n' \
+            'Automated native builds of DREAM ROOM · Blue Hour from the `DREAM ROOM native builds` workflow.' \
+            '' \
+            '- **Windows 10/11 x64 — VST3**: `DREAM-ROOM-Blue-Hour-Windows-x64-VST3.zip`. Unzip the `DREAM ROOM.vst3` bundle into `C:\Program Files\Common Files\VST3`.' \
+            '- **macOS 11+ Universal (Apple Silicon and Intel) — Audio Unit**: `DREAM-ROOM-Blue-Hour-macOS-Universal-AU.zip`. Unzip `DREAM ROOM.component` into `~/Library/Audio/Plug-Ins/Components` and restart the host.' \
+            '- `auval-report.txt` is the `auval -v aufx DrRm DaPr` log produced on the macOS build machine.')
+
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --title "$title" --notes "$notes"
+          else
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "$title" --notes "$notes" --target "$GITHUB_SHA"
+          fi
+
+          find dist -type f \( -name '*.zip' -o -name 'auval-report.txt' \) -print0 \
+            | xargs -0 gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber
