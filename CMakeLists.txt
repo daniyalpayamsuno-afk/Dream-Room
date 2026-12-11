@@ -2,11 +2,19 @@ cmake_minimum_required(VERSION 3.22)
 project(DreamRoom VERSION 1.0.0 LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Compile every source as UTF-8 so non-ASCII text never depends on the machine code page.
+# The C++ sources are kept ASCII-only as well (see Tools/check_source_encoding.py).
+if(MSVC)
+  add_compile_options(/utf-8 /source-charset:utf-8 /execution-charset:utf-8)
+endif()
+
 option(DREAMROOM_DSP_ONLY "Build standalone DSP tests without JUCE" OFF)
 add_executable(DreamRoomDSPTests Tests/DSPTests.cpp)
 target_include_directories(DreamRoomDSPTests PRIVATE DSP Presets)
 enable_testing()
 add_test(NAME DreamRoomDSPTests COMMAND DreamRoomDSPTests)
+
 if(DREAMROOM_DSP_ONLY)
   return()
 endif()
@@ -36,6 +44,5 @@ target_include_directories(DreamRoom PRIVATE DSP GUI Presets)
 target_compile_definitions(DreamRoom PUBLIC JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
 target_link_libraries(DreamRoom PRIVATE DreamRoomArtwork juce::juce_audio_utils juce::juce_dsp PUBLIC juce::juce_recommended_config_flags juce::juce_recommended_lto_flags)
 if(MSVC)
-  target_compile_options(DreamRoom PRIVATE /utf-8)
+  target_compile_options(DreamRoom PRIVATE /utf-8 /source-charset:utf-8 /execution-charset:utf-8)
 endif()
-

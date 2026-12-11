@@ -11,7 +11,8 @@ public: explicit DreamEditor(DreamProcessor&);~DreamEditor() override;void paint
 private:
  DreamProcessor& p;DreamLook look;struct Control{int param;float x,y,d;std::unique_ptr<juce::Slider> slider;std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> attachment;};std::vector<Control> controls;
  struct Item{juce::Image image;juce::Rectangle<float> rect;};std::vector<Item> art;juce::Image room;
- juce::TextButton previous{"‹"},next{"›"},preset{"PRESETS"},save{""},copy{""},undo{""},redo{""},power{""};std::unique_ptr<juce::AudioProcessorValueTreeState::ButtonAttachment> bypassAttach;std::unique_ptr<juce::FileChooser> chooser;
+ juce::TextButton previous{juce::String::charToString(0x2039)},next{juce::String::charToString(0x203a)},
+                 preset{"PRESETS"},save{""},copy{""},undo{""},redo{""},power{""};std::unique_ptr<juce::AudioProcessorValueTreeState::ButtonAttachment> bypassAttach;std::unique_ptr<juce::FileChooser> chooser;
  juce::dsp::FFT fft{9};std::array<float,1024> fftData{};std::array<float,50> bars{};std::array<float,100> motionHistory{};int hist=0;
  void timerCallback() override;void showPresets();void savePreset();void loadPreset();void add(int,float,float,float);juce::Rectangle<int> at(float,float,float,float) const;
  JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(DreamEditor)

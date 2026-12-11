@@ -43,6 +43,15 @@ retention period.
 The macOS bundle is ad hoc signed for validation only. Developer ID signing, hardened runtime and
 notarization for distribution are separate release steps.
 
+## Text encoding
+
+MSVC compiles narrow literals with the machine code page unless `/utf-8` is active, and JUCE reads
+those bytes as UTF-8. The left/right preset arrows and the popup menu ellipsis were therefore
+displayed as `â...` on Western Windows installations. The build now passes
+`/utf-8 /source-charset:utf-8 /execution-charset:utf-8` to every target, and the C++ sources are kept
+ASCII-only: Unicode glyphs are created at runtime with `juce::String::charToString (codePoint)`.
+`Tools/check_source_encoding.py` fails the workflow when a source file contains a byte above 0x7F.
+
 ## Known limitations
 
 `auval` runs on macOS only; a DAW loading pass and listening test still have to be done in a host on
