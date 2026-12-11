@@ -2,6 +2,18 @@
 
 D.A PRODUCTION native reverb, chorus and pitch movement effect. This edition applies the approved Blue Hour interface to the existing DREAM ROOM 1.0 processor, parameter IDs, saved state and 50 factory presets.
 
+## Downloads
+
+Ready-to-install binaries are attached to the rolling release
+[DREAM ROOM · Blue Hour 1.0.0 native builds](https://github.com/daniyalpayamsuno-afk/Dream-Room/releases/tag/v1.0.0-blue-hour):
+
+* **Windows x64 VST3** — `DREAM-ROOM-Blue-Hour-Windows-x64-VST3.zip`
+* **macOS Universal AU** (Apple Silicon and Intel) — `DREAM-ROOM-Blue-Hour-macOS-Universal-AU.zip`
+* **AU validation log** — `auval-report.txt` (`AU VALIDATION SUCCEEDED.`)
+
+The same archives are uploaded as workflow artifacts on every run of
+`.github/workflows/build.yml`.
+
 ## Build from this source
 
 Extract the ZIP into the root of a GitHub repository, including the hidden `.github` directory. In GitHub Actions, choose **DREAM ROOM native builds** and run the workflow. The Windows job packages a 64-bit VST3 bundle. The macOS job builds a Universal Audio Unit for Apple Silicon and Intel and archives its component with executable permissions. The macOS workflow uses ad hoc signing for its own validation. Distribution signing and notarization are separate release steps.
@@ -43,7 +55,7 @@ The engine accepts mono and stereo. It mixes the dry output with a reverb based 
 
 `QA` contains offline previews and a side-by-side comparison. Its 3× and 5× PNGs are full-size compositions of the independent layers. The room raster is resampled at the larger preview dimensions. The active display in the stills is illustrative. The plugin uses processor data in the running editor.
 
-See [Visual QA](QA/visual-qa.md) and [Artwork integration](Documentation/Blue-Hour-Artwork.md).
+See [Visual QA](QA/visual-qa.md), [Artwork integration](Documentation/Blue-Hour-Artwork.md) and [Native builds](Documentation/Native-Builds.md).
 
 ## Source fixes in this revision
 
