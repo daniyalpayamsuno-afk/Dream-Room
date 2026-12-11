@@ -1,0 +1,509 @@
+﻿[
+    {
+        "path":  "Assets/brand.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          366,
+                          54
+                      ],
+        "rgba":  true,
+        "sizeBytes":  3538,
+        "sha256":  "09e045e19ea9df8067ca5acbd1fb115209a28d02b54c2babcaad5babde4135b3",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/copy_icon.png",
+        "format":  "PNG",
+        "role":  "Toolbar icon",
+        "pixelSize":  [
+                          57,
+                          57
+                      ],
+        "rgba":  true,
+        "sizeBytes":  232,
+        "sha256":  "c29c3a2bd2a886de4e4876dcea0a85dfbc87221a630bb854129d35d62b28a02c",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/header.png",
+        "format":  "PNG",
+        "role":  "UI glass",
+        "pixelSize":  [
+                          2776,
+                          168
+                      ],
+        "rgba":  true,
+        "sizeBytes":  9105,
+        "sha256":  "b723a6c26079b2064bf85037b94ca8709459353836e408ac4743459f3ba3dd59",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/knob_main.png",
+        "format":  "PNG",
+        "role":  "Fixed rotary face and machining",
+        "pixelSize":  [
+                          1254,
+                          1254
+                      ],
+        "rgba":  true,
+        "sizeBytes":  2082349,
+        "sha256":  "ced23777f42d67ba3772f0ce43818aed4deba49736a4c042c41dcbd2cb881622",
+        "provenance":  "Separate artwork; see Artwork documentation"
+    },
+    {
+        "path":  "Assets/knob_small.png",
+        "format":  "PNG",
+        "role":  "Fixed rotary face and machining",
+        "pixelSize":  [
+                          384,
+                          384
+                      ],
+        "rgba":  true,
+        "sizeBytes":  231597,
+        "sha256":  "7f2640d5822344874c5a833dddda7a9f6b42fd4e17beef418abc03a0ae3e4c9a",
+        "provenance":  "Separate artwork; see Artwork documentation"
+    },
+    {
+        "path":  "Assets/knob_trim.png",
+        "format":  "PNG",
+        "role":  "Fixed rotary face and machining",
+        "pixelSize":  [
+                          256,
+                          256
+                      ],
+        "rgba":  true,
+        "sizeBytes":  108797,
+        "sha256":  "24be715e44cc3530cac3096e9798baf4aaee05541fa5feb0fa70b0128a9a9e1f",
+        "provenance":  "Separate artwork; see Artwork documentation"
+    },
+    {
+        "path":  "Assets/label_chorus.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1822,
+        "sha256":  "6dadc47d8120e05541e4edce5c11752fc7645646a6ccb16dff75de6cb9d5f4b1",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_damp.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1300,
+        "sha256":  "566f1189d04b23f2ca4dd19efca89bd075a969310a404d111bb8c48fccb6c7cc",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_decay.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1456,
+        "sha256":  "1baa31d4d597dc94c1ed531d041ec98c80d721548b3b608c981b00b6d2d63187",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_dream.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          660,
+                          60
+                      ],
+        "rgba":  true,
+        "sizeBytes":  2844,
+        "sha256":  "50da217cd8582d847fe0930fcf5963469d1789b68b7ed6b050a391e2c81a12d7",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_drift.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  919,
+        "sha256":  "6c4e05ba25c34eb88d682b2de65941c4d680eee9a49e494c856c1f8a9e9a7dee",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_high.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1264,
+        "sha256":  "7a369d8a2b0c6d60f9551cde74ed1fe71041c18a231dee2f547f9195e2ce69e3",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_low.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1723,
+        "sha256":  "b63d882d2ba8fbbe103679da78eaac96f1a7488d07257b918b4e93ef4f15c4cb",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_mix.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  997,
+        "sha256":  "7ffc6cbcb20c52c2b41033fade5d559f242daafde09004468ec6dcf2de652f84",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_output.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1154,
+        "sha256":  "480578e47160ffc53bf8658804dc3bb980880f15c843a548c8e4eb0ac9e866e9",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_pre.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1651,
+        "sha256":  "cc51c37f1ff71aa1ede6ac8354877de6a7bee6dceef7c37f1ad5942a809bbcc6",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_size.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  2001,
+        "sha256":  "deb7f3611c138e8df0ea783441e4f66e36a9367152ce751c6a977cc65cacb84e",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_tone.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1100,
+        "sha256":  "1467b1e926ba4d709798e31cd3d2552caa882ef6f0babdcd4590cdd43f7f658b",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/label_width.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          279,
+                          38
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1137,
+        "sha256":  "d12ab11c822e527c1bbb0911243cf62ff818d9948e900dd85d226d5b53f26dfc",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/modulation_glass.png",
+        "format":  "PNG",
+        "role":  "UI glass",
+        "pixelSize":  [
+                          1348,
+                          192
+                      ],
+        "rgba":  true,
+        "sizeBytes":  8042,
+        "sha256":  "15304cf1ddfd648044d328b558d505659b16b4f53f44bce637c2042bd7682069",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/mod_glass.png",
+        "format":  "PNG",
+        "role":  "UI glass",
+        "pixelSize":  [
+                          846,
+                          786
+                      ],
+        "rgba":  true,
+        "sizeBytes":  18913,
+        "sha256":  "8271d3fd867a718a2276a144d1a5fdb20371a172c5818440a705eb3eb1ba0c67",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/mod_title.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          360,
+                          45
+                      ],
+        "rgba":  true,
+        "sizeBytes":  2234,
+        "sha256":  "aadd90687087279899b0bf621613eb65bd6f39d0f94034f6815f0c97dc9185a9",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/moon_logo.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          72,
+                          80
+                      ],
+        "rgba":  true,
+        "sizeBytes":  506,
+        "sha256":  "7b05e1088199e66e2229505e62bc9bae3bc56ddf7301aa36835fc98f01c8eb42",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/moon_title.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          96,
+                          78
+                      ],
+        "rgba":  true,
+        "sizeBytes":  558,
+        "sha256":  "118d53882fd7ca388b0a1711ca428de2e31c164febcf680922da0db3810917ad",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/power_icon.png",
+        "format":  "PNG",
+        "role":  "Toolbar icon",
+        "pixelSize":  [
+                          57,
+                          57
+                      ],
+        "rgba":  true,
+        "sizeBytes":  335,
+        "sha256":  "495d2be86c318dc1d14cbcdf97a51c478eeb8f9fc8727c1a4522e510bc97448b",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/preset_frame.png",
+        "format":  "PNG",
+        "role":  "UI glass",
+        "pixelSize":  [
+                          970,
+                          106
+                      ],
+        "rgba":  true,
+        "sizeBytes":  5893,
+        "sha256":  "8b78f4664b56de2fa4b6504990eef30db340f9c9e354e1be8ba1c1abe59b5adf",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/redo_icon.png",
+        "format":  "PNG",
+        "role":  "Toolbar icon",
+        "pixelSize":  [
+                          57,
+                          57
+                      ],
+        "rgba":  true,
+        "sizeBytes":  323,
+        "sha256":  "5a7c7a43a420e97874fef6b4ccbf060101250be318a3c8fdb12a20fcb2662d75",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/reverb_glass.png",
+        "format":  "PNG",
+        "role":  "UI glass",
+        "pixelSize":  [
+                          840,
+                          786
+                      ],
+        "rgba":  true,
+        "sizeBytes":  18835,
+        "sha256":  "0f113be1bfeabe8c04486b74d287159e8c47eac987343b5bfce6aa4270206bc5",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/reverb_title.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          315,
+                          45
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1344,
+        "sha256":  "bd5400803aa674fa52a808d57755362b3cf6291f20f1a87a5b4bb2f5b1d04f96",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/room.png",
+        "format":  "PNG",
+        "role":  "Clean room background",
+        "pixelSize":  [
+                          1448,
+                          1086
+                      ],
+        "rgba":  false,
+        "sizeBytes":  1813808,
+        "sha256":  "ac7b8e2689db40130f46e7f302c555cff68170e0b87aee7a92dbb592cd16af57",
+        "provenance":  "Separate artwork; see Artwork documentation"
+    },
+    {
+        "path":  "Assets/save_icon.png",
+        "format":  "PNG",
+        "role":  "Toolbar icon",
+        "pixelSize":  [
+                          57,
+                          57
+                      ],
+        "rgba":  true,
+        "sizeBytes":  281,
+        "sha256":  "a0841087b807415af1fab275d3d16c41ca1f7bb170c46a272fa4fd02c39c746f",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/star.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          342,
+                          40
+                      ],
+        "rgba":  true,
+        "sizeBytes":  360,
+        "sha256":  "064214f66eb5391d9d5f36746fcee6d4b02274590bc5008c4b0705549ec26110",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/subtitle.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          1062,
+                          60
+                      ],
+        "rgba":  true,
+        "sizeBytes":  3617,
+        "sha256":  "63b0436d4a9b38363e3adf4756cab7d076d136e4a4799ba07475d8ebc1bd25f9",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/title.png",
+        "format":  "PNG",
+        "role":  "Fixed label, lettering, or decoration",
+        "pixelSize":  [
+                          942,
+                          105
+                      ],
+        "rgba":  true,
+        "sizeBytes":  6644,
+        "sha256":  "9063d625071850048e62569fc8ed5d826b8e8f1f5371f48bfa7cadad514454c5",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/tone_glass.png",
+        "format":  "PNG",
+        "role":  "UI glass",
+        "pixelSize":  [
+                          2276,
+                          264
+                      ],
+        "rgba":  true,
+        "sizeBytes":  11949,
+        "sha256":  "843d50f1a875eb4013b6ae70b1ebe05e7cc8cac501e817504bbe270322272601",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Assets/undo_icon.png",
+        "format":  "PNG",
+        "role":  "Toolbar icon",
+        "pixelSize":  [
+                          57,
+                          57
+                      ],
+        "rgba":  true,
+        "sizeBytes":  318,
+        "sha256":  "58f52e98b44ad3919695aef2e4557e8fd62845e3d5a09691ffed3bcdd5382621",
+        "provenance":  "Independent procedural artwork from the existing DREAM ROOM source"
+    },
+    {
+        "path":  "Artwork/Masters/blue-hour-dream-cap.png",
+        "format":  "PNG",
+        "role":  "Fixed rotary face and machining",
+        "pixelSize":  [
+                          1254,
+                          1254
+                      ],
+        "rgba":  true,
+        "sizeBytes":  2082349,
+        "sha256":  "ced23777f42d67ba3772f0ce43818aed4deba49736a4c042c41dcbd2cb881622",
+        "provenance":  "Separate artwork; see Artwork documentation"
+    },
+    {
+        "path":  "Artwork/Masters/blue-hour-room.png",
+        "format":  "PNG",
+        "role":  "Clean room background",
+        "pixelSize":  [
+                          1448,
+                          1086
+                      ],
+        "rgba":  false,
+        "sizeBytes":  1813808,
+        "sha256":  "ac7b8e2689db40130f46e7f302c555cff68170e0b87aee7a92dbb592cd16af57",
+        "provenance":  "Separate artwork; see Artwork documentation"
+    },
+    {
+        "path":  "Artwork/Masters/blue-hour-secondary-cap.png",
+        "format":  "PNG",
+        "role":  "Fixed rotary face and machining",
+        "pixelSize":  [
+                          1254,
+                          1254
+                      ],
+        "rgba":  true,
+        "sizeBytes":  1880955,
+        "sha256":  "95f8fe2ed0c6f0ffe1688c3b87c1f08c0f35160dfe6b4e7b9f3bf10be3173cf0",
+        "provenance":  "Separate artwork; see Artwork documentation"
+    }
+]
