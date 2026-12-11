@@ -15,6 +15,12 @@ target_include_directories(DreamRoomDSPTests PRIVATE DSP Presets)
 enable_testing()
 add_test(NAME DreamRoomDSPTests COMMAND DreamRoomDSPTests)
 
+find_package(Python3 COMPONENTS Interpreter QUIET)
+if(Python3_Interpreter_FOUND)
+  add_test(NAME DreamRoomSourceEncoding
+           COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/Tools/check_source_encoding.py)
+endif()
+
 if(DREAMROOM_DSP_ONLY)
   return()
 endif()
