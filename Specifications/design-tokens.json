@@ -1,0 +1,17 @@
+﻿{
+    "arcInactive":  "#344969",
+    "background":  "#080e1a",
+    "geometry":  "native pointer and arc over fixed-lit cap",
+    "arcActive":  [
+                      "#f0f3ff",
+                      "#72baff"
+                  ],
+    "glass":  [
+                  "#1b3359",
+                  "#091a36",
+                  "#051530",
+                  "#1e4275"
+              ],
+    "text":  "#dcecff",
+    "rasterType":  "existing DejaVu Serif and Lato labels rendered to asset; runtime values native sans"
+}

@@ -1,0 +1,171 @@
+﻿{
+    "automation":  "JUCE APVTS attachments; double click resets each rotary; DSP smooths parameter changes",
+    "parameters":  [
+                       {
+                           "id":  "dream",
+                           "label":  "Dream",
+                           "min":  0,
+                           "max":  100,
+                           "step":  0.1,
+                           "default":  65,
+                           "unit":  "%",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "size",
+                           "label":  "Room Size",
+                           "min":  0,
+                           "max":  100,
+                           "step":  0.1,
+                           "default":  72,
+                           "unit":  "%",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "decay",
+                           "label":  "Decay",
+                           "min":  0.2,
+                           "max":  20,
+                           "step":  0.01,
+                           "default":  4.2,
+                           "unit":  "s",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "pre",
+                           "label":  "Pre-Delay",
+                           "min":  0,
+                           "max":  250,
+                           "step":  0.1,
+                           "default":  24,
+                           "unit":  "ms",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "damp",
+                           "label":  "Damp",
+                           "min":  0,
+                           "max":  100,
+                           "step":  0.1,
+                           "default":  58,
+                           "unit":  "%",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "chorus",
+                           "label":  "Chorus",
+                           "min":  0,
+                           "max":  100,
+                           "step":  0.1,
+                           "default":  46,
+                           "unit":  "%",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "drift",
+                           "label":  "Drift",
+                           "min":  0,
+                           "max":  100,
+                           "step":  0.1,
+                           "default":  32,
+                           "unit":  "%",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "width",
+                           "label":  "Width",
+                           "min":  0,
+                           "max":  150,
+                           "step":  0.1,
+                           "default":  120,
+                           "unit":  "%",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "mix",
+                           "label":  "Mix",
+                           "min":  0,
+                           "max":  100,
+                           "step":  0.1,
+                           "default":  70,
+                           "unit":  "%",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "tone",
+                           "label":  "Tone",
+                           "min":  -9,
+                           "max":  9,
+                           "step":  0.1,
+                           "default":  0,
+                           "unit":  "dB",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "low",
+                           "label":  "Low Cut",
+                           "min":  20,
+                           "max":  1200,
+                           "step":  1,
+                           "default":  120,
+                           "unit":  "Hz",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "high",
+                           "label":  "High Cut",
+                           "min":  1500,
+                           "max":  20000,
+                           "step":  1,
+                           "default":  14500,
+                           "unit":  "Hz",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "output",
+                           "label":  "Output",
+                           "min":  -24,
+                           "max":  12,
+                           "step":  0.1,
+                           "default":  0,
+                           "unit":  "dB",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "depth",
+                           "label":  "Depth",
+                           "min":  0,
+                           "max":  100,
+                           "step":  0.1,
+                           "default":  35,
+                           "unit":  "%",
+                           "type":  "continuous",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       },
+                       {
+                           "id":  "bypass",
+                           "label":  "Bypass",
+                           "min":  0,
+                           "max":  1,
+                           "step":  1,
+                           "default":  0,
+                           "unit":  "",
+                           "type":  "boolean workflow",
+                           "normalization":  "linear rescale from min through max, then quantize to step"
+                       }
+                   ],
+    "version":  1
+}

@@ -1,0 +1,22 @@
+﻿{
+    "offlinePreview":  "Illustrated activity in visual comparison only; idle and bypass previews have no generated activity.",
+    "spectrum":  {
+                     "source":  "post-processor mono sum",
+                     "idle":  "falls to short baseline when the input is silent",
+                     "transform":  "512-point FFT in GUI",
+                     "view":  "lower panel",
+                     "window":  "Hann",
+                     "transport":  "512 atomic samples and write position"
+                 },
+    "motion":  {
+                   "history":  100,
+                   "range":  [
+                                 -1,
+                                 1
+                             ],
+                   "view":  "upper panel",
+                   "source":  "DSP modulation oscillator scaled by Depth",
+                   "transport":  "atomic float"
+               },
+    "rateHz":  30
+}

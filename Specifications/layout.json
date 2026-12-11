@@ -1,0 +1,1237 @@
+﻿{
+    "aspectRatio":  "4:3",
+    "maximum":  [
+                    1408,
+                    1056
+                ],
+    "minimum":  [
+                    704,
+                    528
+                ],
+    "scaling":  "fixed aspect with linear coordinates",
+    "canvas":  [
+                   1408,
+                   1056
+               ],
+    "components":  [
+                       {
+                           "id":  "header",
+                           "asset":  "Assets/header.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          10,
+                                          12,
+                                          1388,
+                                          84
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "preset_frame",
+                           "asset":  "Assets/preset_frame.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          437,
+                                          29,
+                                          485,
+                                          53
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "modulation_glass",
+                           "asset":  "Assets/modulation_glass.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          363,
+                                          293,
+                                          674,
+                                          96
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "reverb_glass",
+                           "asset":  "Assets/reverb_glass.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          84,
+                                          431,
+                                          420,
+                                          393
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "mod_glass",
+                           "asset":  "Assets/mod_glass.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          905,
+                                          431,
+                                          423,
+                                          393
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "tone_glass",
+                           "asset":  "Assets/tone_glass.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          139,
+                                          839,
+                                          1138,
+                                          132
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "brand",
+                           "asset":  "Assets/brand.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          104,
+                                          36,
+                                          244,
+                                          36
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "title",
+                           "asset":  "Assets/title.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          390,
+                                          155,
+                                          628,
+                                          70
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "subtitle",
+                           "asset":  "Assets/subtitle.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          350,
+                                          248,
+                                          708,
+                                          40
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "reverb_title",
+                           "asset":  "Assets/reverb_title.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          194,
+                                          440,
+                                          210,
+                                          30
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "mod_title",
+                           "asset":  "Assets/mod_title.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          1000,
+                                          440,
+                                          240,
+                                          30
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "moon_logo",
+                           "asset":  "Assets/moon_logo.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          51,
+                                          28,
+                                          48,
+                                          53
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "moon_title",
+                           "asset":  "Assets/moon_title.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          672,
+                                          112,
+                                          64,
+                                          52
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "star",
+                           "asset":  "Assets/star.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          590,
+                                          221,
+                                          228,
+                                          27
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_dream",
+                           "asset":  "Assets/label_dream.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          484,
+                                          753.0,
+                                          440,
+                                          40
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_size",
+                           "asset":  "Assets/label_size.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          104,
+                                          600.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_decay",
+                           "asset":  "Assets/label_decay.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          302,
+                                          600.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_pre",
+                           "asset":  "Assets/label_pre.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          104,
+                                          773.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_damp",
+                           "asset":  "Assets/label_damp.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          302,
+                                          773.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_chorus",
+                           "asset":  "Assets/label_chorus.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          924,
+                                          600.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_drift",
+                           "asset":  "Assets/label_drift.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          1123,
+                                          600.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_width",
+                           "asset":  "Assets/label_width.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          924,
+                                          773.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_mix",
+                           "asset":  "Assets/label_mix.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          1123,
+                                          773.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_tone",
+                           "asset":  "Assets/label_tone.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          142,
+                                          922.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_low",
+                           "asset":  "Assets/label_low.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          334,
+                                          922.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_high",
+                           "asset":  "Assets/label_high.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          892,
+                                          922.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "label_output",
+                           "asset":  "Assets/label_output.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          1089,
+                                          922.5,
+                                          186,
+                                          25
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "save_icon",
+                           "asset":  "Assets/save_icon.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          957,
+                                          35,
+                                          38,
+                                          38
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "copy_icon",
+                           "asset":  "Assets/copy_icon.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          1022,
+                                          35,
+                                          38,
+                                          38
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "undo_icon",
+                           "asset":  "Assets/undo_icon.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          1142,
+                                          35,
+                                          38,
+                                          38
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "redo_icon",
+                           "asset":  "Assets/redo_icon.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          1207,
+                                          35,
+                                          38,
+                                          38
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "power_icon",
+                           "asset":  "Assets/power_icon.png",
+                           "z":  1,
+                           "interactive":  false,
+                           "bounds":  [
+                                          1327,
+                                          35,
+                                          38,
+                                          38
+                                      ],
+                           "role":  "art"
+                       },
+                       {
+                           "id":  "room",
+                           "asset":  "Assets/room.png",
+                           "z":  0,
+                           "interactive":  false,
+                           "bounds":  [
+                                          0,
+                                          0,
+                                          1408,
+                                          1056
+                                      ],
+                           "role":  "background"
+                       },
+                       {
+                           "bounds":  [
+                                          385,
+                                          309,
+                                          459,
+                                          70
+                                      ],
+                           "interactive":  false,
+                           "id":  "motion",
+                           "z":  2,
+                           "role":  "telemetry"
+                       },
+                       {
+                           "bounds":  [
+                                          537,
+                                          858,
+                                          345,
+                                          70
+                                      ],
+                           "interactive":  false,
+                           "id":  "spectrum",
+                           "z":  2,
+                           "role":  "telemetry"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "dream",
+                           "valueBounds":  [
+                                               612,
+                                               793,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "dream",
+                           "hit":  [
+                                       532,
+                                       408,
+                                       344,
+                                       344
+                                   ],
+                           "bounds":  [
+                                          532,
+                                          408,
+                                          344,
+                                          344
+                                      ],
+                           "label":  "DREAM",
+                           "labelBounds":  [
+                                               484,
+                                               753.0,
+                                               440,
+                                               40
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         704,
+                                         580
+                                     ],
+                           "asset":  "Assets/knob_main.png",
+                           "role":  "parameter",
+                           "tooltip":  "DREAM",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "size",
+                           "valueBounds":  [
+                                               105,
+                                               620.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "size",
+                           "hit":  [
+                                       137.5,
+                                       480.5,
+                                       119,
+                                       119
+                                   ],
+                           "bounds":  [
+                                          137.5,
+                                          480.5,
+                                          119,
+                                          119
+                                      ],
+                           "label":  "ROOM SIZE",
+                           "labelBounds":  [
+                                               104,
+                                               600.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         197,
+                                         540
+                                     ],
+                           "asset":  "Assets/knob_small.png",
+                           "role":  "parameter",
+                           "tooltip":  "ROOM SIZE",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "decay",
+                           "valueBounds":  [
+                                               303,
+                                               620.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "decay",
+                           "hit":  [
+                                       335.5,
+                                       480.5,
+                                       119,
+                                       119
+                                   ],
+                           "bounds":  [
+                                          335.5,
+                                          480.5,
+                                          119,
+                                          119
+                                      ],
+                           "label":  "DECAY",
+                           "labelBounds":  [
+                                               302,
+                                               600.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         395,
+                                         540
+                                     ],
+                           "asset":  "Assets/knob_small.png",
+                           "role":  "parameter",
+                           "tooltip":  "DECAY",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "pre",
+                           "valueBounds":  [
+                                               105,
+                                               793.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "pre",
+                           "hit":  [
+                                       137.5,
+                                       653.5,
+                                       119,
+                                       119
+                                   ],
+                           "bounds":  [
+                                          137.5,
+                                          653.5,
+                                          119,
+                                          119
+                                      ],
+                           "label":  "PRE-DELAY",
+                           "labelBounds":  [
+                                               104,
+                                               773.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         197,
+                                         713
+                                     ],
+                           "asset":  "Assets/knob_small.png",
+                           "role":  "parameter",
+                           "tooltip":  "PRE-DELAY",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "damp",
+                           "valueBounds":  [
+                                               303,
+                                               793.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "damp",
+                           "hit":  [
+                                       335.5,
+                                       653.5,
+                                       119,
+                                       119
+                                   ],
+                           "bounds":  [
+                                          335.5,
+                                          653.5,
+                                          119,
+                                          119
+                                      ],
+                           "label":  "DAMP",
+                           "labelBounds":  [
+                                               302,
+                                               773.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         395,
+                                         713
+                                     ],
+                           "asset":  "Assets/knob_small.png",
+                           "role":  "parameter",
+                           "tooltip":  "DAMP",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "chorus",
+                           "valueBounds":  [
+                                               925,
+                                               620.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "chorus",
+                           "hit":  [
+                                       957.5,
+                                       480.5,
+                                       119,
+                                       119
+                                   ],
+                           "bounds":  [
+                                          957.5,
+                                          480.5,
+                                          119,
+                                          119
+                                      ],
+                           "label":  "CHORUS",
+                           "labelBounds":  [
+                                               924,
+                                               600.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         1017,
+                                         540
+                                     ],
+                           "asset":  "Assets/knob_small.png",
+                           "role":  "parameter",
+                           "tooltip":  "CHORUS",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "drift",
+                           "valueBounds":  [
+                                               1124,
+                                               620.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "drift",
+                           "hit":  [
+                                       1156.5,
+                                       480.5,
+                                       119,
+                                       119
+                                   ],
+                           "bounds":  [
+                                          1156.5,
+                                          480.5,
+                                          119,
+                                          119
+                                      ],
+                           "label":  "DRIFT",
+                           "labelBounds":  [
+                                               1123,
+                                               600.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         1216,
+                                         540
+                                     ],
+                           "asset":  "Assets/knob_small.png",
+                           "role":  "parameter",
+                           "tooltip":  "DRIFT",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "width",
+                           "valueBounds":  [
+                                               925,
+                                               793.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "width",
+                           "hit":  [
+                                       957.5,
+                                       653.5,
+                                       119,
+                                       119
+                                   ],
+                           "bounds":  [
+                                          957.5,
+                                          653.5,
+                                          119,
+                                          119
+                                      ],
+                           "label":  "WIDTH",
+                           "labelBounds":  [
+                                               924,
+                                               773.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         1017,
+                                         713
+                                     ],
+                           "asset":  "Assets/knob_small.png",
+                           "role":  "parameter",
+                           "tooltip":  "WIDTH",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "mix",
+                           "valueBounds":  [
+                                               1124,
+                                               793.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "mix",
+                           "hit":  [
+                                       1156.5,
+                                       653.5,
+                                       119,
+                                       119
+                                   ],
+                           "bounds":  [
+                                          1156.5,
+                                          653.5,
+                                          119,
+                                          119
+                                      ],
+                           "label":  "MIX",
+                           "labelBounds":  [
+                                               1123,
+                                               773.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         1216,
+                                         713
+                                     ],
+                           "asset":  "Assets/knob_small.png",
+                           "role":  "parameter",
+                           "tooltip":  "MIX",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "tone",
+                           "valueBounds":  [
+                                               143,
+                                               942.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "tone",
+                           "hit":  [
+                                       196.5,
+                                       844.5,
+                                       77,
+                                       77
+                                   ],
+                           "bounds":  [
+                                          196.5,
+                                          844.5,
+                                          77,
+                                          77
+                                      ],
+                           "label":  "TONE",
+                           "labelBounds":  [
+                                               142,
+                                               922.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         235,
+                                         883
+                                     ],
+                           "asset":  "Assets/knob_trim.png",
+                           "role":  "parameter",
+                           "tooltip":  "TONE",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "low",
+                           "valueBounds":  [
+                                               335,
+                                               942.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "low",
+                           "hit":  [
+                                       388.5,
+                                       844.5,
+                                       77,
+                                       77
+                                   ],
+                           "bounds":  [
+                                          388.5,
+                                          844.5,
+                                          77,
+                                          77
+                                      ],
+                           "label":  "LOW CUT",
+                           "labelBounds":  [
+                                               334,
+                                               922.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         427,
+                                         883
+                                     ],
+                           "asset":  "Assets/knob_trim.png",
+                           "role":  "parameter",
+                           "tooltip":  "LOW CUT",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "high",
+                           "valueBounds":  [
+                                               893,
+                                               942.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "high",
+                           "hit":  [
+                                       946.5,
+                                       844.5,
+                                       77,
+                                       77
+                                   ],
+                           "bounds":  [
+                                          946.5,
+                                          844.5,
+                                          77,
+                                          77
+                                      ],
+                           "label":  "HIGH CUT",
+                           "labelBounds":  [
+                                               892,
+                                               922.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         985,
+                                         883
+                                     ],
+                           "asset":  "Assets/knob_trim.png",
+                           "role":  "parameter",
+                           "tooltip":  "HIGH CUT",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "output",
+                           "valueBounds":  [
+                                               1090,
+                                               942.5,
+                                               184,
+                                               27
+                                           ],
+                           "parameter":  "output",
+                           "hit":  [
+                                       1143.5,
+                                       844.5,
+                                       77,
+                                       77
+                                   ],
+                           "bounds":  [
+                                          1143.5,
+                                          844.5,
+                                          77,
+                                          77
+                                      ],
+                           "label":  "OUTPUT",
+                           "labelBounds":  [
+                                               1089,
+                                               922.5,
+                                               186,
+                                               25
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         1182,
+                                         883
+                                     ],
+                           "asset":  "Assets/knob_trim.png",
+                           "role":  "parameter",
+                           "tooltip":  "OUTPUT",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "interactive":  true,
+                           "id":  "depth",
+                           "valueBounds":  [
+                                               945,
+                                               340,
+                                               81,
+                                               28
+                                           ],
+                           "parameter":  "depth",
+                           "hit":  [
+                                       891,
+                                       315,
+                                       50,
+                                       50
+                                   ],
+                           "bounds":  [
+                                          891,
+                                          315,
+                                          50,
+                                          50
+                                      ],
+                           "label":  "DEPTH",
+                           "labelBounds":  [
+                                               951,
+                                               307,
+                                               70,
+                                               23
+                                           ],
+                           "z":  3,
+                           "angleDegrees":  [
+                                                225,
+                                                495
+                                            ],
+                           "pivot":  [
+                                         916,
+                                         340
+                                     ],
+                           "asset":  null,
+                           "role":  "parameter",
+                           "tooltip":  "DEPTH",
+                           "angleConvention":  "from noon clockwise"
+                       },
+                       {
+                           "tooltip":  "Previous factory preset",
+                           "id":  "previous",
+                           "hit":  [
+                                       444,
+                                       31,
+                                       48,
+                                       49
+                                   ],
+                           "bounds":  [
+                                          444,
+                                          31,
+                                          48,
+                                          49
+                                      ],
+                           "z":  3,
+                           "label":  "Previous factory preset",
+                           "role":  "workflow",
+                           "interactive":  true
+                       },
+                       {
+                           "tooltip":  "Next factory preset",
+                           "id":  "next",
+                           "hit":  [
+                                       870,
+                                       31,
+                                       48,
+                                       49
+                                   ],
+                           "bounds":  [
+                                          870,
+                                          31,
+                                          48,
+                                          49
+                                      ],
+                           "z":  3,
+                           "label":  "Next factory preset",
+                           "role":  "workflow",
+                           "interactive":  true
+                       },
+                       {
+                           "tooltip":  "Open preset browser",
+                           "id":  "preset",
+                           "hit":  [
+                                       494,
+                                       31,
+                                       374,
+                                       49
+                                   ],
+                           "bounds":  [
+                                          494,
+                                          31,
+                                          374,
+                                          49
+                                      ],
+                           "z":  3,
+                           "label":  "Open preset browser",
+                           "role":  "workflow",
+                           "interactive":  true
+                       },
+                       {
+                           "tooltip":  "Save user preset",
+                           "id":  "save",
+                           "hit":  [
+                                       950,
+                                       29,
+                                       52,
+                                       53
+                                   ],
+                           "bounds":  [
+                                          950,
+                                          29,
+                                          52,
+                                          53
+                                      ],
+                           "z":  3,
+                           "label":  "Save user preset",
+                           "role":  "workflow",
+                           "interactive":  true
+                       },
+                       {
+                           "tooltip":  "Copy current parameter state as XML",
+                           "id":  "copy",
+                           "hit":  [
+                                       1015,
+                                       29,
+                                       52,
+                                       53
+                                   ],
+                           "bounds":  [
+                                          1015,
+                                          29,
+                                          52,
+                                          53
+                                      ],
+                           "z":  3,
+                           "label":  "Copy current parameter state as XML",
+                           "role":  "workflow",
+                           "interactive":  true
+                       },
+                       {
+                           "tooltip":  "Undo parameter edit",
+                           "id":  "undo",
+                           "hit":  [
+                                       1134,
+                                       29,
+                                       52,
+                                       53
+                                   ],
+                           "bounds":  [
+                                          1134,
+                                          29,
+                                          52,
+                                          53
+                                      ],
+                           "z":  3,
+                           "label":  "Undo parameter edit",
+                           "role":  "workflow",
+                           "interactive":  true
+                       },
+                       {
+                           "tooltip":  "Redo parameter edit",
+                           "id":  "redo",
+                           "hit":  [
+                                       1200,
+                                       29,
+                                       52,
+                                       53
+                                   ],
+                           "bounds":  [
+                                          1200,
+                                          29,
+                                          52,
+                                          53
+                                      ],
+                           "z":  3,
+                           "label":  "Redo parameter edit",
+                           "role":  "workflow",
+                           "interactive":  true
+                       },
+                       {
+                           "tooltip":  "Bypass effect",
+                           "id":  "bypass",
+                           "hit":  [
+                                       1320,
+                                       29,
+                                       53,
+                                       53
+                                   ],
+                           "bounds":  [
+                                          1320,
+                                          29,
+                                          53,
+                                          53
+                                      ],
+                           "z":  3,
+                           "label":  "Bypass effect",
+                           "role":  "workflow",
+                           "interactive":  true
+                       }
+                   ],
+    "editorDefault":  [
+                          1056,
+                          792
+                      ]
+}

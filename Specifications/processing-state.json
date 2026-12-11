@@ -1,0 +1,18 @@
+﻿{
+    "factoryPresets":  50,
+    "tailEstimateSeconds":  30,
+    "stateType":  "DREAM_ROOM_STATE",
+    "bypass":  "host-visible and ramps to dry inside the engine",
+    "sidechain":  false,
+    "fields":  [
+                   "parameters",
+                   "program"
+               ],
+    "latencySamples":  0,
+    "userExtension":  ".dreamroom",
+    "parameterVersion":  1,
+    "routing":  [
+                    "mono",
+                    "stereo"
+                ]
+}
