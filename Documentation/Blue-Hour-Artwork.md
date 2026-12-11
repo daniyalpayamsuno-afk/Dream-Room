@@ -1,0 +1,9 @@
+# Blue Hour artwork integration
+
+The approved source is `Artwork/Approved-Reference.png`. It is stored at its original 1446 × 1088 pixels. The runtime coordinate system remains 1408 × 1056, with a default editor of 1056 × 792 and resize limits of 704 × 528 through 1408 × 1056. The tiny image ratio difference is absorbed when comparing the reference against the exact 4:3 viewport.
+
+The original room and two fixed-light cap images were generated independently with the approved composition as a visual guide. The clean plate, cap faces, six glass pieces, static text labels and toolbar glyphs are individually embedded. The smaller cap variants are downsampled exports. No external font file is included. Original raster text uses DejaVu Serif and Lato. Readouts and status use the JUCE platform default sans serif. `Tools/create_art.py` recreates the procedural ramp, wordmarks and glyphs using Pillow, NumPy and the locally installed fonts. Run `Tools/Make-Blue-Hour-Glass.ps1` after regenerating the base artwork to restore the Blue Hour glass gradients.
+
+The native pointer and value arc use the same normalized JUCE slider position and move clockwise through 270 degrees. Metallic lighting and the cloud reflection stay stationary. The room and artwork stay fixed while the modulation history and post-processor audio spectrum update from real processor data. Power bypass is indicated by OFF, and disabled undo/redo buttons retain their accessible meanings.
+
+`Specifications` contains runtime geometry, colors, parameter metadata, state and telemetry descriptions, and SHA-256 inventory. `Tools/Make-Blue-Hour-Specs.ps1` regenerates the JSON for the packaged artwork. `Tools/Compose-Blue-Hour.ps1` assembles offline visual previews on Windows, including comparison, default, min/max window sizes, control extrema, idle and bypass. Use the existing CMake targets to validate runtime behavior in the supported hosts.
